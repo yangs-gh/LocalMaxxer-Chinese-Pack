@@ -1,0 +1,5 @@
+{
+  "name": "Chinese Output",
+  "description": "Use Simplified Chinese for explanations, progress updates, visible reasoning summaries, and final answers while preserving code, commands, paths, logs, and technical identifiers.",
+  "extras": 0
+}
